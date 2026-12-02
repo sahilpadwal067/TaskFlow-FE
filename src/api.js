@@ -1,7 +1,7 @@
 import axios from "axios"
 
 const API=axios.create({
-    baseURL:"http://localhost:5000/api/tasks",
+    baseURL:"https://taskflow-be-zl6t.onrender.com/api/tasks",
 });
 
 export default API;
